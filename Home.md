@@ -1,0 +1,1 @@
+Welcome to the beni-confiscati-aperti wiki!
