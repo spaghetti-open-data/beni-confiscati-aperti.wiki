@@ -1,1 +1,3 @@
-Welcome to the beni-confiscati-aperti wiki!
+[Confiscati Bene](http://www.spaghettiopendata.org/wordpress) è un sito dimostrativo, completamente interattivo e funzionante, di come potrebbe essere un sito open data dell'Agenzia Nazionale per i Beni Sequestrati e Confiscati. È stato progettato e realizzato da alcuni civic hackers di [Spaghetti Open Data](http://www.spaghettiopendata.org), a partire da un hackathon organizzato a Bologna il 29 marzo 2014. 
+
+Il sito vero dell'ANBSC invece è [così](http://www.benisequestraticonfiscati.it/Joomla/). 
