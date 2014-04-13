@@ -3,6 +3,7 @@
 Il sito vero dell'ANBSC invece è [così](http://www.benisequestraticonfiscati.it/Joomla/). 
 
 # Da fare
-* inserire l'indice qui
-* scrivere testo su tecnica di scraping
+* inserire l'indice del wiki qui
+* scrivere testo su tecnica di scraping (assegnato ad Andrea)
 * pagina con la squadra di lavoro (con nome, fotina, account twitter, short-bio) (prendere come riferimento il file Team)
+* aggiornare pagina dei dati con link a CSV, JSON e REST API (aggiungere su questo accesso)
