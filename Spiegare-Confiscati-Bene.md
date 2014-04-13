@@ -1,0 +1,3 @@
+* i dati sui beni confiscati alle mafie devono essere accessibili in modo più semplice, diretto e ricco. Per liberarne la grande energia potenziale è indispensabile pubblicarli in Open Data
+* i dati pubblicati sul sito dell'"Agenzia Nazionale per l'amministrazione e la destinazione dei beni sequestrati e confiscati alla criminalità" non sono completi, primari, tempestivi e riutilizzabili. Li abbiamo estratti, resi disponibili in Open Data ed abbiamo creato dei piccoli dimostratori che mostrino come se ne potrebbe fare riuso in termini di visualizzazione e analisi
+* chiediamo all'Agenzia Nazionale di aprire questi dati in modo che possano essere Confiscati bene
