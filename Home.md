@@ -3,7 +3,7 @@
 Il sito vero dell'ANBSC invece è [così](http://www.benisequestraticonfiscati.it/Joomla/). 
 
 # Da fare
-* inserire l'indice del wiki qui
+* inserire l'indice del wiki qui (le pagine già esistenti sono [queste](https://github.com/spaghetti-open-data/beni-confiscati-aperti/wiki/_pages)
 * scrivere testo (per il wiki) su tecnica di scraping (assegnato ad Andrea)
 * pagina con la squadra di lavoro (con nome, fotina, account twitter, short-bio) (prendere come riferimento il file [Team](https://docs.google.com/spreadsheet/ccc?key=0Avfg6U054cBWdENwYVlpLWhpVk9RVU1hU1NmQjA1TWc&usp=drive_web))
 * aggiornare pagina dei dati con link a CSV, JSON e REST API (@aborruso aggiungerà info su questo tipo di accesso)
