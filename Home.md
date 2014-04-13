@@ -8,3 +8,4 @@ Il sito vero dell'ANBSC invece è [così](http://www.benisequestraticonfiscati.i
 * pagina con la squadra di lavoro (con nome, fotina, account twitter, short-bio) (prendere come riferimento il file Team)
 * aggiornare pagina dei dati con link a CSV, JSON e REST API (aggiungere su questo accesso)
 * scrivere microtutorial di avvio all'uso di exhibit e leaflet
+* scrivere testo sullo schema dei dati che pubblicheremo
