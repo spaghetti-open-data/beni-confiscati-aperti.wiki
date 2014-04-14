@@ -16,6 +16,6 @@ Il sito vero dell'ANBSC invece è [così](http://www.benisequestraticonfiscati.i
 ### Da fare #
 * scrivere testo (per il wiki) su tecnica di scraping (assegnato ad Andrea)
 * pagina con la squadra di lavoro (con nome, fotina, account twitter, short-bio) (prendere come riferimento il file [Team](https://docs.google.com/spreadsheet/ccc?key=0Avfg6U054cBWdENwYVlpLWhpVk9RVU1hU1NmQjA1TWc&usp=drive_web))
-* aggiornare pagina dei dati con link a CSV, JSON e REST API (@aborruso aggiungerà info su questo tipo di accesso)
-* scrivere microtutorial di avvio all'uso di exhibit (assegnato a Massimo) e leaflet (Andrea e Lorenzo?)
+* aggiornare pagina dei dati con link a CSV, JSON (fatto) e REST API (@aborruso aggiungerà info su questo tipo di accesso)
+* scrivere microtutorial di avvio all'uso di exhibit (fatto, Massimo) e leaflet (Andrea e Lorenzo?)
 * scrivere testo sullo schema dei dati che pubblicheremo (si fa riferimento a al DB estratto da ANBSC)
