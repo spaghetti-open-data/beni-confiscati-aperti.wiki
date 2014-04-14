@@ -16,23 +16,17 @@ Quindi, una volta caricato il file di dati nel webserver, nella sezione `<head>`
 `<link href="dati/beni_confiscati.json" type="application/json" rel="exhibit-data" />`
 ## Librerie Javascript
 Per un utilizzo immediato, basta riferirsi alla libreria ospitata dal progetto (a regime si potrebbe ospitare le librerie nel proprio spazio web). Bisogna inserire il codice seguente nella sezione `<head>` del codice html della pagina. Se si vogliono visualizzare viste particolari (ad esempio, le mappe) bisogna indicare il riferimento anche alle specifiche librerie.
-`<!-- caricamento motore Exhibit -->
-    <script src="http://api.simile-widgets.org/exhibit/current/exhibit-api.js"></script>
-<!-- di seguito eventuali estensioni necessarie -->
-    <link rel="exhibit-extension" href="http://api.simile-widgets.org/exhibit/current/extensions/map/map-extension.js"/>`
+`<script src="http://api.simile-widgets.org/exhibit/current/exhibit-api.js"></script>`
+`<link rel="exhibit-extension" href="http://api.simile-widgets.org/exhibit/current/extensions/map/map-extension.js"/>`
 
 ## Implementazione viste
-A questo punto, nella sezione <body> dell'html, è possibile richiamare direttamente le viste disponibili.
+A questo punto, nella sezione `<body>` dell'html, è possibile richiamare direttamente le viste disponibili.
 La più semplice è la TabularView, inseribile così:
-`<div data-ex-role="exhibit-view"
-data-ex-label="Tabella"
-data-ex-view-class="Exhibit.TabularView"
+`<div data-ex-role="exhibit-view" data-ex-label="Tabella" data-ex-view-class="Exhibit.TabularView"
 data-ex-columns=".COD_REG, .COD_PRO, .comune, .tipo_scr"
-data-ex-column-labels="Regione, Provincia, Comune, Categoria"
-data-ex-paginate="true"
-></div>`
+data-ex-column-labels="Regione, Provincia, Comune, Categoria" data-ex-paginate="true"></div>`
 nel dettaglio:
-* `data-ex-role="exhibit-view"` definisce che il <div> deve essere interpretato come un elemento di Exhibit
+* `data-ex-role="exhibit-view"` definisce che il `<div>` deve essere interpretato come un elemento di Exhibit
 * `data-ex-view-class="Exhibit.TabularView"` dice che il tipo di vista è una Tabella
 * `data-ex-label="Tabella"` è l'etichetta/titolo che vogliamo appaia
 * `data-ex-columns=".COD_REG, .COD_PRO, .comune, .tipo_scr"` indica i campi (colonne) come sono registrate nel file di dati 
