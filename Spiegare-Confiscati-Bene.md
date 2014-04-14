@@ -1,3 +1,7 @@
-* i dati sui beni confiscati alle mafie devono essere accessibili in modo più semplice, diretto e ricco. Per liberarne la grande **energia potenziale** è indispensabile pubblicarli in **Open Data**
-* i dati pubblicati sul sito dell'"Agenzia Nazionale per l'amministrazione e la destinazione dei beni sequestrati e confiscati alla criminalità" non sono completi, primari, tempestivi e riutilizzabili. Li abbiamo estratti, resi disponibili in Open Data ed abbiamo creato dei piccoli dimostratori che mostrino come se ne potrebbe fare riuso in termini di visualizzazione e analisi
-* chiediamo all'Agenzia Nazionale di aprire questi dati in modo che possano essere **Confiscati bene**
+Lo Stato italiano confisca aziende, case e appartamenti e terreni di proprietà di persone condannate per reati di mafia. L'[Agenzia nazionale per l'amministrazione e la destinazione dei beni sequestrati e confiscati alla criminalità organizzata](http://www.benisequestraticonfiscati.it/Joomla/) provvede a riassegnarli a soggetti "puliti", per integrarli nella parte sana dell'economia e della società. 
+
+La disponibilità di informazioni semplici, dirette e ricche sui beni confiscati alle mafie permette alle imprese sane e alla società civile di costruire su di essi progetti di impresa sostenibile e di creazione di valore sociale. Ciascun bene confiscato ma non riassegnato imprigiona in sé energia potenziale, che dovrebbe invece essere liberata sul territorio. 
+
+I dati pubblicati sul sito dell'ANBSC non sono completi, primari, tempestivi e riutilizzabili. Li abbiamo estratti, resi disponibili in Open Data ed abbiamo creato dei piccoli dimostratori che mostrino come se ne potrebbe fare riuso in termini di visualizzazione e analisi. Consideratelo un regalo di [Spaghetti Open Data](http://www.spaghettiopendata.org), un segno di apprezzamento per il lavoro prezioso fatto dall'ANBSC e dalle tante imprese e associazioni che lavorano sui beni confiscati in tutta Italia.
+
+Noi siamo arrivati fino a qui, ma moltissimo si può ancora fare. Per proseguire insieme, chiediamo all'Agenzia Nazionale di aprire questi dati in modo che possano essere **Confiscati bene**
