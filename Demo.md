@@ -1,1 +1,1 @@
-Una demo interattiva si trova qui: [http://www.spaghettiopendata.org/wordpress](http://www.spaghettiopendata.org/wordpress)
+Una demo interattiva si trova qui: [http://spaghetti-open-data.github.io/beni-confiscati-aperti/](http://spaghetti-open-data.github.io/beni-confiscati-aperti/)
