@@ -12,7 +12,7 @@ Il sito vero dell'ANBSC invece è [così](http://www.benisequestraticonfiscati.i
 6. [Tutorial scraping dati con import.io](https://github.com/spaghetti-open-data/beni-confiscati-aperti/wiki/Tutorial-scraping)
 7. [Tutorial GitHub](https://github.com/spaghetti-open-data/beni-confiscati-aperti/wiki/Tutorial-GitHub)
 8. [Tutorial Exhibit 3.0](https://github.com/spaghetti-open-data/beni-confiscati-aperti/wiki/Tutorial-Exhibit-3.0)
-9. [Credits](https://github.com/spaghetti-open-data/beni-confiscati-aperti/wiki/Credits)
+9. [Workflow e credits](https://github.com/spaghetti-open-data/beni-confiscati-aperti/wiki/Workflow-e-credits)
 
 ### Da fare #
 * scrivere testo (per il wiki) su tecnica di scraping (assegnato ad Andrea)
