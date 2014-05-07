@@ -2,7 +2,7 @@ In fisica, l'energia potenziale gravitazionale di un corpo è data dalla formula
 
 <pre><code>EPg = M * G * H</code></pre>
 
-Dove EPg indica l'energia potenziale grazitazonale, M la massa del corpo, H la sua altezza e G la forza (costante) esercitata dal campo gravitazionale in quel punto. L'idea fondamentale è che l'energia potenziale gravitazionale di un corpo non dipende solo dal corpo stesso, *ma anche dalla sua posizione nello spazio*. 
+Dove EPg indica l'energia potenziale gravitazonale, M la massa del corpo, H la sua altezza e G la forza (costante) esercitata dal campo gravitazionale in quel punto. L'idea fondamentale è che l'energia potenziale gravitazionale di un corpo non dipende solo dal corpo stesso, *ma anche dalla sua posizione nello spazio*. 
 
 Per analogia, definiamo energia potenziale di un bene confiscato, ma non ancora riassegnato, come un indicatore dell'impatto economico che quel bene potrebbe avere se venisse riassegnato. Siamo interessati non tanto a calcolarlo come valore assoluto, quanto a disporre i beni confiscati non riassegnati in ordine di energia potenziale. Proponiamo l'energia potenziale dei beni confiscati come uno strumento che ANBSC può usare per calendarizzare le proprie decisioni: là dove l'energia potenziale è massima, le decisioni di riassegnazione dei beni confiscati hanno il massimo dell'impatto. 
 
