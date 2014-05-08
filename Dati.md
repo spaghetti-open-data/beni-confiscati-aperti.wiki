@@ -2,14 +2,19 @@ I dati di base utilizzati da questo sito dimostrativo sono raccolti nella cartel
 
 I files effettivamente utilizzati dalla pagina sono nella cartella `js/data/` sempre del _branch gh-pages_.
 
-## Accesso tramite REST API
+# Accesso tramite REST API
 
+<div>
+###################################################################
 Ci sono tre 'views' per accentrare i dati
-* countCategoria
-* countSottocategoria
-* statobySottocategoria
 
-### Cloudant-DB 'beni-confiscati-aperti'
+- countCategoria
+- countSottocategoria
+- statobySottocategoria
+
+###################################################################
+##            Cloudant-DB 'beni-confiscati-aperti'
+###################################################################
 
 # primi 10 documenti
 https://opps.cloudant.com/beni-confiscati-aperti/_all_docs?include_docs=true&limit=10
@@ -73,3 +78,4 @@ https://opps.cloudant.com/beni-confiscati-aperti/_design/stat/_view/statobySotto
 https://opps.cloudant.com/beni-confiscati-aperti/_design/stat/_view/statobySottocategoria?group_level=2&startkey=[%22In%20gestione%22]&endkey=[%22Non%20confiscati%20in%20via%20autonoma%22,{}]
 
 ####################################################################
+</div>
