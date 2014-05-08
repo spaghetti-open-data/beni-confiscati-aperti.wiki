@@ -4,7 +4,7 @@ I files effettivamente utilizzati dalla pagina sono nella cartella `js/data/` se
 
 # Accesso tramite REST API
 
-<div>
+<pre>
 ###################################################################
 Ci sono tre 'views' per accentrare i dati
 
@@ -78,4 +78,4 @@ https://opps.cloudant.com/beni-confiscati-aperti/_design/stat/_view/statobySotto
 https://opps.cloudant.com/beni-confiscati-aperti/_design/stat/_view/statobySottocategoria?group_level=2&startkey=[%22In%20gestione%22]&endkey=[%22Non%20confiscati%20in%20via%20autonoma%22,{}]
 
 ####################################################################
-</div>
+</pre>
