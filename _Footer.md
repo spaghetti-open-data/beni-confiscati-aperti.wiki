@@ -1,0 +1,1 @@
+Confiscati Bene di SOD14 è distribuito con [Licenza Creative Commons Attribuzione 4.0 Internazionale](http://creativecommons.org/licenses/by/4.0/).
