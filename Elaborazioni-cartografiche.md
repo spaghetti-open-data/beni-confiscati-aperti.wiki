@@ -9,6 +9,6 @@ Dettagliare
 # Coroplete di energia potenziale
 Dettagliare
 # Cluster map
-Dettagliare
+Mappa su layer OpenStreetMap collegata con il dataset aggiornata giornalmente in automatico. Ha la visualizzazione per tipo di beni filtrabile, e con la georeferenzazione per città. I colori identificano la tipologia di bene confiscato. Realizzata da @piersoft 
 
 **URL**: http://www.apposta.biz/prove/mappabcmsod14.php#5/42.618/13.271
